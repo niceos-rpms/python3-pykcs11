@@ -1,0 +1,22 @@
+{
+  "branch": "niceos-5.2",
+  "excluded_examples": [
+    {
+      "path": "SOURCES/python3-pykcs11-1.5.18.tar.gz",
+      "reason": "heavy:SOURCES/*.tar.*"
+    }
+  ],
+  "files_copied": 10,
+  "files_excluded": 1,
+  "generated_at_utc": "2026-05-02T13:10:22Z",
+  "generator": {
+    "name": "niceos_distgit_import_https_v12.py",
+    "version": "12.0"
+  },
+  "include_heavy": false,
+  "include_scanner_raw": false,
+  "package": "python3-pykcs11",
+  "repo": "rpms/python3-pykcs11",
+  "schema": "niceos.distgit-import-manifest.v1",
+  "sync_mode": "mirror"
+}

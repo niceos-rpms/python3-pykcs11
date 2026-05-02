@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/LudovicRousseau/PyKCS11"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "python3-pykcs11",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pykcs11"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bd59b1a5430ae3dc242476350c36f97c185d12bb10595bfdb56c72cd2990b63c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "27e4f109a68512a817fe437f59d1c2175887aef7eff808b801d558c0dcad6605"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pykcs11@1.5.18-1",
+      "type": "library",
+      "version": "1.5.18-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "96c20818e8217be45fb557445b6f55d68a3a6ffb97bfb899c10f79aa660a74d9"
+        }
+      ],
+      "name": "python3-pykcs11-1.5.18.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": ""
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/LudovicRousseau/PyKCS11/archive/refs/tags/1.5.18.tar.gz#python3-pykcs11-1.5.18.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "python3-pykcs11-1.5.18.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "PyKCS11",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pykcs11"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pykcs11"
+        }
+      ],
+      "purl": "pkg:pypi/PyKCS11@1.5.18",
+      "type": "library",
+      "version": "1.5.18"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/LudovicRousseau/PyKCS11"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "python3-pykcs11",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pykcs11"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bd59b1a5430ae3dc242476350c36f97c185d12bb10595bfdb56c72cd2990b63c"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "27e4f109a68512a817fe437f59d1c2175887aef7eff808b801d558c0dcad6605"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pykcs11@1.5.18-1",
+      "type": "library",
+      "version": "1.5.18-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "5.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

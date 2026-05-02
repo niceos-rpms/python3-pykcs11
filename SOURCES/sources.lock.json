@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "python3-pykcs11-1.5.18.tar.gz",
+      "gost12": "98b7a3eac0d600d1842652e804916297595de889aff147fbb3d4193de0e847c6",
+      "index": null,
+      "kind": "Source",
+      "pool_path": "python3-pykcs11-1.5.18.tar.gz",
+      "remote_url": "https://github.com/LudovicRousseau/PyKCS11/archive/refs/tags/1.5.18.tar.gz#python3-pykcs11-1.5.18.tar.gz",
+      "sha256": "96c20818e8217be45fb557445b6f55d68a3a6ffb97bfb899c10f79aa660a74d9",
+      "size": 112903,
+      "token": "https://github.com/LudovicRousseau/PyKCS11/archive/refs/tags/1.5.18.tar.gz#python3-pykcs11-1.5.18.tar.gz",
+      "wanted": "python3-pykcs11-1.5.18.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-pykcs11",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.18-1",
+    "name": "python3-pykcs11",
+    "release": "1",
+    "version": "1.5.18"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-pykcs11.spec",
+    "gost12": "31820a65786826ea39ac03537f9f9bd8e9c687aa5cb5b69fdba129d5e33d8b73",
+    "preprocessed_sha256": "5018ffda6f2ff14bb974106e5b9873573a89086840d3c03df8bea69240b90b76",
+    "sha256": "bd59b1a5430ae3dc242476350c36f97c185d12bb10595bfdb56c72cd2990b63c"
+  }
+}
